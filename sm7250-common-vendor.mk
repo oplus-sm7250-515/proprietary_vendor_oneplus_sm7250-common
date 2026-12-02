@@ -9,7 +9,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/boe1024_nt37800_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_nt37800_eyeprotect_data.xml \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/boe1024_nt37800_srgb_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_nt37800_srgb_eyeprotect_data.xml \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/init/android.hardware.drm@1.3-service.widevine.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.drm@1.3-service.widevine.rc \
-    vendor/oneplus/sm7250-common/proprietary/odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/init/vendor.oplus.hardware.oplusSensor@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.oplusSensor@1.0-service.rc \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/izat.conf:$(TARGET_COPY_OUT_ODM)/etc/izat.conf \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/samsung1024_amb655uv01_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/samsung1024_amb655uv01_eyeprotect_data.xml \
@@ -811,7 +810,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@4.0-service.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
     manifest_oplusSensor.xml \
-    manifest_oplus_fingerprint.xml \
     adpl \
     adsprpcd \
     cdsprpcd \
@@ -880,9 +878,7 @@ PRODUCT_PACKAGES += \
     tcmd \
     wfdservice \
     android.hardware.drm@1.3-service.widevine \
-    vendor.oplus.hardware.biometrics.fingerprint@2.1-service \
-    vendor.oplus.hardware.oplusSensor@1.0-service \
-    init.oplus.fingerprints
+    vendor.oplus.hardware.oplusSensor@1.0-service
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
